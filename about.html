@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; References — JazzCash</title>
+  <style>
+    :root {
+      --red: #e31837;
+      --red-dark: #a60e26;
+      --yellow: #ffc72c;
+      --yellow-soft: #fff8db;
+      --bg: #f6f4f4;
+      --card: #ffffff;
+      --ink: #1a1a1a;
+      --muted: #555555;
+      --border: #e2d4d6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--red);
+      color: #ffffff;
+      padding: 28px 20px;
+      border-bottom: 6px solid var(--yellow);
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+    header h1 { margin: 0 0 6px; font-size: 1.9rem; }
+    header p { margin: 0; color: var(--yellow-soft); }
+    nav {
+      background: #141414;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav .wrap { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    nav a, nav button {
+      color: #ffffff;
+      background: transparent;
+      border: 1px solid rgba(255, 199, 44, 0.45);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    nav a:hover, nav button:hover {
+      background: var(--yellow);
+      color: #141414;
+      font-weight: 600;
+    }
+    nav a[aria-current="page"] {
+      background: var(--red);
+      color: var(--yellow);
+      border-color: var(--yellow);
+      font-weight: 700;
+    }
+    main.wrap { padding: 26px 16px 40px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--yellow);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: var(--red);
+      font-size: 1.3rem;
+      border-left: 4px solid var(--yellow);
+      padding-left: 10px;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    thead th {
+      background: var(--red);
+      color: var(--yellow);
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--red-dark);
+    }
+    tbody td { padding: 10px 12px; border: 1px solid var(--border); }
+    tbody tr:nth-child(even) { background: var(--yellow-soft); }
+    .note {
+      background: var(--yellow-soft);
+      border-left: 4px solid var(--red);
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+    figure { margin: 14px 0 0; }
+    figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 2px solid var(--yellow);
+      display: block;
+    }
+    figcaption { margin-top: 6px; font-size: 0.9rem; color: var(--muted); }
+    footer {
+      background: #141414;
+      color: #ffffff;
+      text-align: center;
+      padding: 18px 16px;
+      border-top: 5px solid var(--yellow);
+    }
+    footer a { color: var(--yellow); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>About &amp; References</h1>
+      <p>JazzCash ICT Project — Team Members, OneNote Plan &amp; Sources</p>
+    </div>
+  </header>
+
+  <nav aria-label="Site navigation">
+    <div class="wrap">
+      <button type="button" onclick="goBackSmart()">← Back</button>
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="tutorial.html">Tutorials</a>
+      <a href="Benefits and Risks.html">Benefits</a>
+      <a href="survey.html">Survey</a>
+      <a href="results (1).html">Results</a>
+      <a href="about.html" aria-current="page">About</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section>
+      <h2>Team Members &amp; Roll Numbers (6 Members)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Member Name</th>
+            <th>Roll Number</th>
+            <th>Assigned Part</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Sharal Arshad</td><td>BSEF26M048</td><td>OneNote complete+update, features website page, survey website, website compiling, meetings and guidance</td></tr>
+          <tr><td>2</td><td>Muqadas Shehzadi</td><td>BSEF26M055</td><td>About page, website publishing and validation</td></tr>
+          <tr><td>3</td><td>Awaiza Parveen</td><td>BSEF26M014</td><td>OneNote (rough section only), survey form, benefits and risks page</td></tr>
+          <tr><td>4</td><td>Alizah Ali</td><td>BSEF26M041</td><td>Home.html page, result page, Excel analysis + added charts in website</td></tr>
+          <tr><td>5</td><td>Sania Suleman</td><td>BSEF26M037</td><td>Tutorial page</td></tr>
+          <tr><td>6</td><td>Mishquat Fatima</td><td>BSEF26M029</td><td>Overleaf report, website tasks</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>MS OneNote Plan Summary</h2>
+      <p>
+        Project timeline, meeting notes, contribution log, and AI usage are maintained here:
+        <a href="https://1drv.ms/o/c/C589099419289809/IgD4kicl768lRK3PfienFnvtARi-XcrjCanS3L3BtjT_0Ng?e=L6f1ch" target="_blank" rel="noopener noreferrer">Open OneNote Notebook</a>
+      </p>
+      <div class="note">
+        Privacy check: All personal phone numbers, CNICs, account IDs, and balances are hidden before publishing.
+        AI assistance was used for drafting and layout support; logs are maintained in OneNote.
+      </div>
+      <figure>
+        <img src="Referencescreen.jpg" alt="JazzCash reference screenshot with personal details blurred">
+        <figcaption>Figure 1: Redacted reference capture for documentation.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>References &amp; Sources</h2>
+      <ol>
+        <li>JazzCash Official Website — <a href="https://www.jazzcash.com.pk/" target="_blank" rel="noopener noreferrer">jazzcash.com.pk</a></li>
+        <li>State Bank of Pakistan (SBP) — <a href="https://www.sbp.org.pk/" target="_blank" rel="noopener noreferrer">sbp.org.pk</a></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      JazzCash ICT Term Project | <a href="results.html">Previous: Results</a>
+    </div>
+  </footer>
+
+  <script>
+    function goBackSmart() {
+      if (window.history.length > 1 && document.referrer) {
+        window.history.back();
+      } else {
+        window.location.href = "results.html";
+      }
+    }
+  </script>
+</body>
+</html>
